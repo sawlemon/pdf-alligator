@@ -1,0 +1,4 @@
+{
+  "name": "PDF Alligator",
+  "description": "An intelligent PDF splitter that uses Gemini AI to identify chapters, remove clutter, and split books into clean, named files."
+}
